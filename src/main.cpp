@@ -257,35 +257,6 @@ void opcontrol() {
     // Put more user control code here!
     // . . .
 
-int x = 127;
-int y = 40;
-
-    // Intake control
-if (master.get_digital(DIGITAL_R2)) {
-  intake.move(127);      
-}
-else if (master.get_digital(DIGITAL_R1)) {
-  intake.move(-127);     
-} else {
-  intake.move(0);
-}
-
-  // Hood control
-if (master.get_digital(DIGITAL_L2)) {
-  hood.move(127);
-  intake.move(127);
-}
-else if (master.get_digital(DIGITAL_L1)) {
-  hood.move(-127); 
-  intake.move(127);    
-} else {
-  hood.move(0);
-  intake.move(0);
-}
-
-if (master.get_digital(DIGITAL_RIGHT)) {
-  
-}
 
     pros::delay(ez::util::DELAY_TIME);  // This is used for timer calculations!  Keep this ez::util::DELAY_TIME
   }
